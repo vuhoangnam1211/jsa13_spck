@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechSeek - Electronics Store</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+
+</head>
+<body>
+
+
+  <header>
+    <div style="display: flex; align-items: center; gap: 10px;">
+      <img src="https://images.vexels.com/media/users/3/143495/isolated/preview/6b80b9965b1ec4d47c31d7eccf8ce4b0-yellow-lightning-bolt-icon.png" alt="TechSeek Logo">
+      <h1>TechSeek</h1>
+    </div>
+    <nav>
+      <a href="signin.html">Sign Out</a>
+    </nav>
+  </header>
+
+  
+  <section class="hero">
+    <div class="slideshow-container">
+      <div class="mySlides fade">
+        <img src="https://cdn.tgdd.vn//News/1173869//23-730x408-1.jpg" alt="Slide 1">
+        <div class="text">Welcome to TechSeek</div>
+      </div>
+      <div class="mySlides fade">
+        <img src="https://phones.mintmobile.com/wp-content/uploads/2024/09/Apple_iPhone_16_Pro_Max_black_titanium_front_back1.png" alt="Slide 2">
+        <div class="text">Your Perfect shop for the latest electronics</div>
+      </div>
+      <div class="mySlides fade">
+        <img src="https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111841_ipad-pro-4gen-mainimage.png" alt="Slide 3">
+        <div class="text">Exclusive deals available now</div>
+      </div>
+    </div>
+    <div class="dots-container">
+      <span class="dot" onclick="currentSlide(1)"></span> 
+      <span class="dot" onclick="currentSlide(2)"></span> 
+      <span class="dot" onclick="currentSlide(3)"></span> 
+    </div>
+  </section>
+
+
+
+    <!--Laptop-->
+  <section class="products">
+    <h2>Laptop</h2>
+    <div class="product-grid">
+
+    <div class="product" 
+           data-title="Asus ROG Strix G16 G614 2025 (Ryzen 9-8940HX | Ram 16GB | SSD 1TB | RTX 5060 8GB | 16in 2.5K 165Hz)" 
+           data-price="37.490.000 đ" 
+           data-desc="A high-performance gaming laptop built for esports and creative workloads, delivering power and stunning visuals." 
+           data-img="https://bizweb.dktcdn.net/thumb/large/100/362/971/products/anh-chup-man-hinh-2025-08-20-185508.png?v=1755691114503">
+        <img src="https://bizweb.dktcdn.net/thumb/large/100/362/971/products/anh-chup-man-hinh-2025-08-20-185508.png?v=1755691114503" alt="asus rog">
+        <h3>Asus ROG Strix G16 (2025)</h3>
+        <p>37.490.000 đ</p>
+        <p>High performance laptop for gamers</p>
+        <button class="view-btn">View Details</button>
+      </div>  
+
+      <div class="product" 
+           data-title=" Thinkbook 14 gen 7 (14″ intel) | 14 inch intel®-powered smb laptop " 
+           data-price="19.290.000 đ"
+           data-desc="A professional 14-inch laptop designed for productivity and mobility, delivering strong Intel® performance, modern security, and sleek portability" 
+           data-img="https://p2-ofp.static.pub//fes/cms/2024/07/17/109vq5fdalv01w5jsu6vh35ncnk5jn890135.png">
+        <img src="https://p2-ofp.static.pub//fes/cms/2024/07/17/109vq5fdalv01w5jsu6vh35ncnk5jn890135.png" alt="thinkbook 14">
+        <h3>ThinkBook 14 Gen 7</h3>
+        <p>19.290.000 đ</p>
+        <p>Smart and reliable laptop for work and business</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+      <div class="product" 
+           data-title="Laptop Dell 15 DC15250 3G7T0" 
+           data-price="20.990.000 đ" 
+           data-desc="The Dell 15 DC15250 3G7T0 delivers dependable performance with a sleek 15-inch display, making it a great choice for everyday tasks like studying, working, browsing, and entertainment." 
+           data-img="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTiojENcLeQ_PqXToYa_nTa4XBSWIZUv_gyljuAQ6sshGuaWQOrkYF676v_kLPKtV1LXGY726n4XeL4gu_a2SsaVDs2OybBX4QQeXa7kgwsuN0Mypm6V6PyexwnUq-2yCJv9_gzAJg&usqp=CAc">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTiojENcLeQ_PqXToYa_nTa4XBSWIZUv_gyljuAQ6sshGuaWQOrkYF676v_kLPKtV1LXGY726n4XeL4gu_a2SsaVDs2OybBX4QQeXa7kgwsuN0Mypm6V6PyexwnUq-2yCJv9_gzAJg&usqp=CAc" alt="laptop dell 15">
+        <h3>Dell 15</h3>
+        <p>20.990.000 đ</p>
+        <p>A reliable 15-inch Dell laptop for work and study.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+      <div class="product" 
+           data-title="MacBook Pro M4 " 
+           data-price="39.999.000 đ" 
+           data-desc="The MacBook Pro M4 14-inch offers fast performance and sleek design with a 10-core CPU, 10-core GPU, 16GB RAM, and 512GB storage, perfect for work and creativity." 
+           data-img="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ9r5k4zMTlKvrgF1JL54FGnGaYmntHLwLoVCjAF4271giWgVB9bN0xxQ2ra1pqH9xiI9VO3Ov2zBnHSHIgGhK4jpCbacePDEJezMIdzVvR2XT5MjwCGqQKLXoMd0TxJLNe5EHo0Lw&usqp=CAc">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ9r5k4zMTlKvrgF1JL54FGnGaYmntHLwLoVCjAF4271giWgVB9bN0xxQ2ra1pqH9xiI9VO3Ov2zBnHSHIgGhK4jpCbacePDEJezMIdzVvR2XT5MjwCGqQKLXoMd0TxJLNe5EHo0Lw&usqp=CAc" alt="macbook pro m4">
+        <h3>MacBook Pro M4</h3>
+        <p>39.999.000 đ</p>
+        <p>A powerful 14-inch MacBook Pro built for performance.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+    </div>
+  </section>
+
+   <!--SmartPhone-->
+    <section class="products">
+    <h2>SmartPhone</h2>
+    <div class="product-grid">
+
+      <div class="product" 
+           data-title="Samsung Galaxy S24 Ultra 5G" 
+           data-price="16.500.000 đ" 
+           data-desc="The Samsung Galaxy S24 Ultra 5G combines high performance, a stunning display, pro-level cameras, and fast 5G connectivity, making it an excellent choice for work, entertainment, and capturing every moment." 
+           data-img="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRnLIXCuGHKo-qd-27ppucRsgjG8ACAS644lw5lPNiKC2XZM95ZxG7_Empgx8rq1AgIhrFXJpRTTN39iCcg00_ZGwXVZauRNkkgMiBwQd28v3l0La-vZezJh4jyrNnyEpib&usqp=CAc">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSzM_ktXRFFpiYUIYb5NsFPUuiJA4Hi_d8ypSyZZPMINCJoftOOnOkEdrFUsivzztgFAMfxluELK8J1eY9LwdAA0V-kdr91XwkVOkAX_eKjcuqMyolOsTd3lOLX3Va0zl1VGFaxNraCjrk&usqp=CAc" alt="samsung s24 ultra">
+        <h3>Samsung Galaxy S24 Ultra </h3>
+        <p>16.500.000 đ</p>
+        <p>Galaxy S24 Ultra 5G lets you  capture and create  without limits.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+      <div class="product" 
+           data-title="iPhone 16 Pro Max" 
+           data-price="40.990.000 đ" 
+           data-desc="The iPhone 16 Pro Max combines Apple’s most advanced technology with a stunning design, powerful performance, and pro-level camera system, making it the ultimate choice for those who want the best in speed, photography, and everyday use." 
+           data-img="https://phones.mintmobile.com/wp-content/uploads/2024/09/Apple_iPhone_16_Pro_Max_black_titanium_front_back1.png">
+        <img src="https://phones.mintmobile.com/wp-content/uploads/2024/09/Apple_iPhone_16_Pro_Max_black_titanium_front_back1.png" alt="iphone 16 pro max">
+        <h3>iPhone 16 Pro Max</h3>
+        <p>40.990.000 đ</p>
+        <p>Latest model with amazing features</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+      <div class="product" 
+           data-title="Redmi Note 14" 
+           data-price="4.500.000 đ" 
+           data-desc="The Redmi Note 14 delivers smooth performance, a vivid display, and reliable battery life, making it a great choice for daily use, entertainment, and staying connected." 
+           data-img="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTLvUIeWg1FmMlDcFqy68k1yQaqndZ2hXTqgrc-oO80OZVX7yPB2lwJsVsZwXm6Y8Awcu1WJlAcntIeUaox565TRf3Amcc8txKw9Fkrm3I6UsNj9BlYIg_id4VbBqs0DVD8ueY8fLY&usqp=CAc">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTLvUIeWg1FmMlDcFqy68k1yQaqndZ2hXTqgrc-oO80OZVX7yPB2lwJsVsZwXm6Y8Awcu1WJlAcntIeUaox565TRf3Amcc8txKw9Fkrm3I6UsNj9BlYIg_id4VbBqs0DVD8ueY8fLY&usqp=CAc" alt="redmit note 14">
+        <h3>Redmi Note 14</h3>
+        <p>4.500.000 đ</p>
+        <p>Redmi Note 14 offers reliable performance with a modern design.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+      <div class="product" 
+           data-title="Vivo X200 Pro" 
+           data-price="16.690.000 đ" 
+           data-desc="The Vivo X200 Pro delivers impressive performance, a vibrant display, and advanced camera technology, making it an excellent choice for users who want style, speed, and versatility in one device." 
+           data-img="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTGaUl6tbI8zP2odRBXhZbf3D96IjIWo-pyS0-n0Q6M48VX1peDyxJPt1Zk9DV6q0MfGZQ17RAN8yKFxtoXwayZawJqj11_oQuLXd2xmJCtDirxEiVeIR00YzuxNZ186p4idw&usqp=CAc">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTGaUl6tbI8zP2odRBXhZbf3D96IjIWo-pyS0-n0Q6M48VX1peDyxJPt1Zk9DV6q0MfGZQ17RAN8yKFxtoXwayZawJqj11_oQuLXd2xmJCtDirxEiVeIR00YzuxNZ186p4idw&usqp=CAc" alt="vivo x200 pro">
+        <h3>Vivo X200 Pro</h3>
+        <p>16.690.000 đ</p>
+        <p>Vivo X200 Pro brings photography and performance to the next level.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+    </div>
+  </section>
+
+    <!--Tablet-->
+    <section class="products">
+    <h2>Tablet</h2>
+    <div class="product-grid">
+
+      <div class="product" 
+           data-title="Surface Pro 7 Core i5 1035G7/12.3 inch QHD (Model 2020)" 
+           data-price="7.490.000 đ" 
+           data-desc="The Surface Pro 7 (2020) with Intel Core i5 and a 12.3-inch QHD display combines the performance of a laptop with the portability of a tablet, making it ideal for work, study, and entertainment on the go." 
+           data-img="https://bizweb.dktcdn.net/thumb/large/100/362/971/products/anh-chup-man-hinh-2025-08-20-185508.png?v=1755691114503">
+        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRRNk4bzlc5RMj8D_-oMBc-8lsgPzRR6Fr8OG9t6dpFrwLptrbPUTusGoIGUPz1_DUujyptp8mr2EgpzF4GPhL6ZNQuxsZF_tBgBcdVNsqnBgiNS9_RI60nv6OVyR3d05wkL_obtBo&usqp=CAc" alt="surface pro 7">
+        <h3>Surface Pro 7</h3>
+        <p>7.490.000 đ</p>
+        <p>Surface Pro 7 adapts to your day with laptop power and tablet flexibility.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+      <div class="product" 
+           data-title="Huawei MatePad SE 11 inch 6GB 128GB" 
+           data-price="5.490.000 đ" 
+           data-desc="The Huawei MatePad SE 11-inch with 6GB RAM and 128GB storage offers smooth performance, an immersive display, and long-lasting battery life, making it a great tablet for learning, streaming, and everyday use." 
+           data-img="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ78qXdXP7aPrCN5JyIZUOfqiu9UWWzU7C7n9FrIcGqr_9k24DzZyfCeDvMffLwMCqJlCQe4PdrbJ44B3Y6feXqWEcXe8HYYMXofPMYq7GWvb1KRYPr0TXqQpF3OxjZXhRT8U8_mhGVRYA&usqp=CAc">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ78qXdXP7aPrCN5JyIZUOfqiu9UWWzU7C7n9FrIcGqr_9k24DzZyfCeDvMffLwMCqJlCQe4PdrbJ44B3Y6feXqWEcXe8HYYMXofPMYq7GWvb1KRYPr0TXqQpF3OxjZXhRT8U8_mhGVRYA&usqp=CAc" alt="huawei matepad">
+        <h3>Huawei MatePad</h3>
+        <p>5.490.000 đ</p>
+        <p>MatePad SE 11 brings big-screen entertainment in a slim design.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+      <div class="product" 
+           data-title="iPad Pro 11 inch M2 2022 - Gen 4" 
+           data-price="19.990.000 đ" 
+           data-desc="The iPad Pro 11-inch (2022, Gen 4) with the M2 chip delivers lightning-fast performance, a stunning Liquid Retina display, and support for Apple Pencil, making it perfect for creativity, productivity, and entertainment anywhere." 
+           data-img="https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111841_ipad-pro-4gen-mainimage.png">
+        <img src="https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111841_ipad-pro-4gen-mainimage.png" alt="ipad pro 11">
+        <h3>iPad Pro 11</h3>
+        <p>19.990.000 đ</p>
+        <p>iPad Pro 11 M2 unlocks pro power in a sleek, portable form.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+      <div class="product" 
+           data-title="Xiaomi Redmi Pad" 
+           data-price="4.210.000 đ" 
+           data-desc="The Xiaomi Redmi Pad delivers smooth performance, a sharp display, and long battery life, making it a versatile tablet for entertainment, study, and daily tasks." 
+           data-img="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ6-fEtiCW2-jYS9wMuAlgRR5JAswcArbVbMVkJEFMNu2DjAdETHl6gwdvdoaWoW1qaFS-BMgDVj1rbNfMNxiFyEWABeEXv3ZrjjrOmk1uvYl40jxAIuN0nv9xp6utVbnJUm4dYhp9zZQ&usqp=CAc">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ6-fEtiCW2-jYS9wMuAlgRR5JAswcArbVbMVkJEFMNu2DjAdETHl6gwdvdoaWoW1qaFS-BMgDVj1rbNfMNxiFyEWABeEXv3ZrjjrOmk1uvYl40jxAIuN0nv9xp6utVbnJUm4dYhp9zZQ&usqp=CAc" alt="xiaomi redmit pad">
+        <h3>Xiaomi Redmi Pad</h3>
+        <p>4.210.000 đ</p>
+        <p>Redmi Pad makes everyday browsing, streaming, and gaming simple and fun.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+    </div>
+  </section>
+
+    <!-- headphones -->
+    <section class="products">  
+    <h2>Wireless Headphones</h2>
+    <div class="product-grid">
+
+      <div class="product" 
+           data-title="Sony WH-1000XM4" 
+           data-price="37.490.000 đ" 
+           data-desc="The Sony WH-1000XM4 combines industry-leading noise cancellation, superior sound quality, and long battery life, making it an excellent choice for travel, work, and everyday listening." 
+           data-img="https://wafuu.com/cdn/shop/products/sony-wh-1000xm4-wireless-premium-noise-canceling-overhead-headphones-with-mic-for-phone-call-and-alexa-voice-control-silver-350482_1080x.jpg?v=1695256804">
+        <img src="https://wafuu.com/cdn/shop/products/sony-wh-1000xm4-wireless-premium-noise-canceling-overhead-headphones-with-mic-for-phone-call-and-alexa-voice-control-silver-350482_1080x.jpg?v=1695256804" alt="Sony WH-1000XM4">
+        <h3>Sony WH-1000XM4</h3>
+        <p>37.490.000 đ</p>
+        <p>Sony WH-1000XM4 lets you enjoy music with smart silence and rich sound.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+      <div class="product" 
+           data-title="Bose QuietComfort Ultra Headphones" 
+           data-price="8.970.000 đ" 
+           data-desc="The Bose QuietComfort Ultra delivers world-class noise cancellation, rich immersive audio, and all-day comfort, making it the perfect choice for music lovers and frequent travelers." 
+           data-img="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSCixJdMKl3PF3CS51yef6rcoDwYQSkxyE95UHpqyhEvuUxGErSomP3-fVRNvYwoFqk2s8xC3wZ2Z3P3fEhndkf527sUJK_ilJw0O5cy7Utbvy4hGXSkHoUMPiOUdfWNt9MLQNgYw&usqp=CAc">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSCixJdMKl3PF3CS51yef6rcoDwYQSkxyE95UHpqyhEvuUxGErSomP3-fVRNvYwoFqk2s8xC3wZ2Z3P3fEhndkf527sUJK_ilJw0O5cy7Utbvy4hGXSkHoUMPiOUdfWNt9MLQNgYw&usqp=CAc" alt="Bose QuietComfort Ultra">
+        <h3>Bose QuietComfort Ultra</h3>
+        <p>8.970.000 đ</p>
+        <p>Bose QuietComfort Ultra surrounds you with pure sound and silence.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+      <div class="product" 
+           data-title="Gaming Logitech G733 LIGHTSPEED Wireless" 
+           data-price="2.250.000 đ" 
+           data-desc="The Logitech G733 offers crisp surround sound, a lightweight wireless design, and vibrant RGB lighting, delivering comfort and performance for long gaming sessions." 
+           data-img="https://bizweb.dktcdn.net/thumb/grande/100/487/147/products/55855-tai-nghe-gaming-logitech-lightspeed-g733-wireless-7-1-rgb-0002-3.jpg?v=1690757233087">
+        <img src="https://bizweb.dktcdn.net/thumb/grande/100/487/147/products/55855-tai-nghe-gaming-logitech-lightspeed-g733-wireless-7-1-rgb-0002-3.jpg?v=1690757233087" alt="Gaming Logitech G733">
+        <h3>Gaming Logitech G733</h3>
+        <p>2.250.000 đ</p>
+        <p>Logitech G733 delivers wireless freedom with style and comfort.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+      <div class="product" 
+           data-title="Razer Kraken V3" 
+           data-price="1.390.000 đ" 
+           data-desc="The Razer Kraken V3 delivers deep surround sound, a comfortable design, and customizable RGB lighting, making it the perfect headset for gamers who want both performance and style." 
+           data-img="https://i5.walmartimages.com/seo/VILINICE-Noise-Cancelling-Headphones-Wireless-Bluetooth-Over-Ear-Headphones-with-Microphone-Black-Q8_b994b99c-835f-42fc-8094-9f6be0f9273b.be59955399cdbd1c25011d4a4251ba9b.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF">
+        <img src="https://i5.walmartimages.com/seo/VILINICE-Noise-Cancelling-Headphones-Wireless-Bluetooth-Over-Ear-Headphones-with-Microphone-Black-Q8_b994b99c-835f-42fc-8094-9f6be0f9273b.be59955399cdbd1c25011d4a4251ba9b.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF" alt="Razer Kraken V3">
+        <h3>Razer Kraken V3</h3>
+        <p>1.390.000 đ</p>
+        <p>Razer Kraken V3 immerses you in rich, powerful gaming audio.</p>
+        <button class="view-btn">View Details</button>
+      </div>
+
+    </div>
+  </section>
+
+  
+  <footer>
+    <p>© 2025 TechSeek. All Rights Reserved.</p>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <img id="modalImage" src="" alt="Product">
+      <h2 id="modalTitle"></h2>
+      <p id="modalPrice"></p>
+      <p id="modalDescription"></p>
+      <button style="margin-top: 10px;">Proceed to Buy</button>
+    </div>
+  </div>
+
+  
+
+
+
+
+
+
+
+
+  
+  <script>
+
+  let slideIndex = 1;
+  showSlides(slideIndex);
+
+  function plusSlides(n) { showSlides(slideIndex += n); }
+  function currentSlide(n) { showSlides(slideIndex = n); }
+
+  function showSlides(n) {
+    let i;
+    let slides = document.getElementsByClassName("mySlides");
+    let dots = document.getElementsByClassName("dot");
+    if (n > slides.length) {slideIndex = 1}
+    if (n < 1) {slideIndex = slides.length}
+    for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";  
+    }
+    for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+    }
+    slides[slideIndex-1].style.display = "block";  
+    dots[slideIndex-1].className += " active";
+  }
+  setInterval(() => { plusSlides(1); }, 4000);
+
+  
+  const modal = document.getElementById("productModal");
+  const closeBtn = document.getElementById("closeModal");
+
+  document.querySelectorAll(".view-btn").forEach(btn => {
+    btn.addEventListener("click", e => {
+      const product = e.target.closest(".product");
+      document.getElementById("modalTitle").innerText = product.dataset.title;
+      document.getElementById("modalPrice").innerText = product.dataset.price;
+      document.getElementById("modalDescription").innerText = product.dataset.desc;
+      document.getElementById("modalImage").src = product.dataset.img;
+      modal.style.display = "flex";
+    });
+  });
+
+  closeBtn.addEventListener("click", () => { modal.style.display = "none"; });
+  window.addEventListener("click", e => { if (e.target === modal) modal.style.display = "none"; });
+  </script>
+  
+</body>
+</html>
